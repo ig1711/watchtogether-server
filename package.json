@@ -1,4 +1,14 @@
 {
   "name": "watchtogether_server",
-  "packageManager": "yarn@4.10.3"
+  "packageManager": "yarn@4.10.3",
+  "type": "module",
+  "scripts": {
+    "dev": "node ."
+  },
+  "dependencies": {
+    "@inquirer/prompts": "^7.9.0",
+    "@sapphire/snowflake": "^3.5.5",
+    "webtorrent": "^2.8.4",
+    "ws": "^8.18.3"
+  }
 }
